@@ -13,7 +13,8 @@
       "Bash(\"/c/Program Files \\(x86\\)/GitHub CLI/gh.exe\" auth status)",
       "Bash(/c/Program Files/GitHub CLI/gh.exe repo:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")"
     ]
   }
 }
